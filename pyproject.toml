@@ -1,0 +1,18 @@
+[project]
+name = "hand-tracker"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "mahesh",email = "maheshudas2077@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "opencv-python (>=4.13.0.92,<5.0.0.0)",
+    "mediapipe (>=0.10.35,<0.11.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
